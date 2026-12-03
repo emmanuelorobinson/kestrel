@@ -1,0 +1,20 @@
+{
+  "stage": "rest-final",
+  "recipe": {
+    "rank": 32,
+    "alpha": 32.0,
+    "sft_epochs": 3,
+    "sft_batch": 16,
+    "sft_lr": 9e-05,
+    "mine_n": 260,
+    "mine_samples": 8,
+    "mine_temp": 0.76,
+    "min_p_human": 0.55,
+    "joint_epochs": 3,
+    "joint_batch": 24,
+    "joint_lr": 9e-05,
+    "eval_temp": 0.72
+  },
+  "train_n": 619,
+  "winners": 138
+}

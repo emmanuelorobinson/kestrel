@@ -1,0 +1,41 @@
+{
+  "sft": {
+    "n": 71,
+    "mean_p_human_v5_pct": 35.8,
+    "turing_pass_0.5_pct": 28.2,
+    "voice_clean_v5_pct": 91.5,
+    "faithful_pct": 88.7,
+    "antithesis_free_pct": 98.6,
+    "crutch_free_pct": 100.0,
+    "fact_grounded_pct": 97.2,
+    "avg_chars": 165.1
+  },
+  "final": {
+    "n": 71,
+    "mean_p_human_v5_pct": 34.0,
+    "turing_pass_0.5_pct": 22.5,
+    "voice_clean_v5_pct": 88.7,
+    "faithful_pct": 94.4,
+    "antithesis_free_pct": 98.6,
+    "crutch_free_pct": 100.0,
+    "fact_grounded_pct": 91.5,
+    "avg_chars": 190.0
+  },
+  "published": {
+    "sft": {
+      "mean_p_human_v5_pct": 36.0
+    },
+    "final": {
+      "mean_p_human_v5_pct": 40.5
+    }
+  },
+  "mining": {
+    "briefs_mined": 260,
+    "total_drafts": 2080,
+    "clean_faithful_drafts": 1531,
+    "turing_passing_drafts": 382,
+    "logic_rejected": 72,
+    "winners_kept": 138,
+    "mean_winner_p_human": 0.747
+  }
+}
